@@ -8,16 +8,12 @@ public class Comptador {
         compte += amount;
     }
 
-    public static void chaneCompeUnsync(int amount) {
+    public static void changeCompteUnsync(int amount) {
         unsyncCompte += amount;
     }
 
     public static synchronized void incrementarCompte() {
         changeCompte(1);
-    }
-
-    public static synchronized void decrementarCompte() {
-        changeCompte(-1);
     }
 
     public static synchronized int getCompte() {

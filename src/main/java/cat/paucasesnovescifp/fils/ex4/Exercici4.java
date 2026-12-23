@@ -20,7 +20,7 @@ public class Exercici4 {
         System.out.println("Fils: "+FILS);
         System.out.println("Increment per fil: "+N);
         System.out.println("Total esperat: "+(FILS*N));
-        
+
         System.out.println("\nResultat amb sincronització: "+Comptador.getCompte());
         System.out.println("Resultat sense sincronització: "+Comptador.getUnsyncCompte());
     }

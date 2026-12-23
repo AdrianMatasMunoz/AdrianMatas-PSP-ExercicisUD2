@@ -11,7 +11,7 @@ public class Incrementador implements Runnable {
     public void run() {
         for(int __ = 0; __ < amount; __++) {
             Comptador.incrementarCompte();
-            Comptador.chaneCompeUnsync(1);
+            Comptador.changeCompteUnsync(1);
         }
     }
 }
